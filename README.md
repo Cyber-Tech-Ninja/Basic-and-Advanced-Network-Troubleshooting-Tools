@@ -19,6 +19,8 @@ tracert
 netstat -b ---> 
 arp -a
 getmac
+netsh interface ipv4 set address name="Ethernet 2" addr=192.168.100.104 or mask=255.0.0.0.
+
 
 
 
